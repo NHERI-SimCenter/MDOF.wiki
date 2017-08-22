@@ -1,12 +1,12 @@
 
-#Tool Name: MDOF (Multi-Degree of Freedom)
+# Tool Name: MDOF (Multi-Degree of Freedom)
 
-#Tool Audience(Users):
+# Tool Audience(Users):
 
 Students taking course in structural dynamics, earthquake or wind engineering.
 Researchers/Practitioners trying to understand a building response
 
-#Tool Purpose:
+# Tool Purpose:
 
 This educational application allows the user to explore the effects of different building parameters on the time history response of a building subjected to earthquake, wind or other loadings that generate a transient response of the structure, i.e. time varying response.
 
@@ -17,7 +17,7 @@ The user can quickly explore the effect of changing weight, height, and stiffnes
 Earthquake Excitation:
 For this input excitation the user can select from some existing ground accelerations or the user can add and select from their own motions. Internally the equations of motions are set up using the uniform excitation approach, i.e. MA + CV + KU = -MAg.  A consequence of this approach is that the floor displacements solved for are relative displacements. These equations are solved using the Newmark constant acceleration method and Newton-Raphson solution algorithm.
 
-Requirements:
+# Requirements:
 
 A user group consisting of Professors teaching courses in dynamics, wind or earthquake engineering and graduate students who have previously taken such courses:  
 
