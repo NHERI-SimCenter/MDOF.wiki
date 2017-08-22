@@ -28,26 +28,26 @@ Non-SimCenter: Prof. Michael Scott (Oregon State Univeristy), Prof. Kevin Mackie
 The following are the main requirements identified. 
 
 1.	User able to modify properties of building and see effect on response:
-a.	Number of Floors
-b.	Building Height and Weight
-c.	Stiffness and Yield properties of Stories
-d.	Floor Masses
-e.	Optionally include PDelta effects
+* Number of Floors
+* Building Height and Weight
+* 	Stiffness and Yield properties of Stories
+* 	Floor Masses
+* 	Optionally include PDelta effects
 2.	User able to save current building properties into a file and subsequently load at any later instance in time.
 3.	User able to view how response parameters change with time:
-a.	Floor displacements and story shear forces.
+* 	Floor displacements and story shear forces.
 4.	User able to subject building to earthquake response:
-a.	User able to select from a range of ground motions stored as files on user system.
-b.	User able to scale motion magnitude.
+* 	User able to select from a range of ground motions stored as files on user system.
+* 	User able to scale motion magnitude.
 5.	User able to subject building to harmonic excitation:
-a.	User able to vary magnitude and frequency of harmonic excitation
+* 	User able to vary magnitude and frequency of harmonic excitation
 6.	User able to subject the building to wind loading
-a.	Wind loads from file on user system.
+* 	Wind loads from file on user system.
 7.	User able to select from various base isolation models to see effect of base isolation on response of building.
 8.	User able to add floor and interstory damper systems to building to see effects of dampers on response of building.
-9.	User able to able to view modal quantaties:
-a.	Modal participation and modal mass
-b.	Modal responses
+9.	User able to able to view modal quantaties for "elastic" building:
+* 	Modal participation and modal mass
+*	Modal responses
 
 Intended Users: Graduate Students/Researchers/Practicing Engineers.
 
@@ -72,8 +72,6 @@ CFD Programming (if necessary) - Michael Motley, Peter McKenzie
 This document and further documentation in form of short video documenting tool use and Verification examples available from tool website.
 
 # User Training/ Support:
-
-
 
 # V&V:
 
