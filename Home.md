@@ -52,6 +52,6 @@ The following are the main requirements identified.
 Intended Users: Graduate Students/Researchers/Practicing Engineers.
 
 
-# Requirments for Building Tool
+# Requirements for Building Tool
 1. User must install Qt
 2. User must download and place in source code directory qcustomplot.h and qcustomplot.cpp
