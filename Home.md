@@ -51,44 +51,7 @@ The following are the main requirements identified.
 
 Intended Users: Graduate Students/Researchers/Practicing Engineers.
 
-# Risks: 
-Computational cost of coupling CFD to FEM if required may be computationally prohibitive for a tool looking to provide immediate feedback to user. Alternative provide Wind/Water loading as a set of prescribed floor loads that is read from a file.
 
-# Communications among team members while tool under development:
-1.	Weekly meeting between Designer and Programmer while tool under active development.
-2.	Weekly show and tell with other SimCenter programmers to elicit feedback while tool under active development.
-3.	Before release of tool, provide tool to user group members for testing and feedback.
-
-# Staffing with Required Expertize:
-
-Tool development requires user interface design, user interface programming, finite element programming for earthquake simulation and computational fluid dynamics for wind/water-structure coupling if necessary. 
-          
-UI Design – Max Rutman.
-UI Programming/FE Programming – Frank McKenna.
-CFD Programming (if necessary) - Michael Motley, Peter McKenzie
-
-# Documentation:
-
-This document and further documentation in form of short video documenting tool use and Verification examples available from tool website.
-
-# User Training/ Support:
-
-# V&V:
-
-Verification Examples:
-1.	User can specify different properties and check fundamental period of structure. Results for a few specific examples from textbooks: 
-a.	Example 10.1, [PAZ]: with w1=52.5k, w2=25.5k, K1=30.7k/in; k2=44.3k/in  T1 = 0.532sec.
-b.	
-2.	User can make changes to default building. Save changes. Restart and load previously saved building.
-3.	User can specify different parameters while viewing displacement and shear force diagrams to see the change in response when new parameters are input.
-4.	Earthquake: Using ‘Dynamic of Structures’ by A.K.Chopra
-a.	Compare to results of 3 linear SDOF models in section 6.4 (fig 6.4.1)
-b.	Compare to results of 3 nonlinear SDOF models in section 7.4 (fig 7.4.3)
-c.	Compare to results of linear MDOF model in Example 13.2.
-5.	Using Matlab source code, compare with results of above
-6.	Compare with results of same Matlab for nonlinear MDOF subject to el Centro. 
-
-
-# Implementation on DesignSafe-ci.
-
-The tool is built as a stand alone desktop application. It is made avai
+# Requirments for Building Tool
+1. User must install Qt
+2. User must download and place in source code directory qcustomplot.h and qcustomplot.cpp
